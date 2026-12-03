@@ -1,0 +1,101 @@
+﻿No,Kode SKU,Kategori,Brand,Nama Produk Katalog,Varian / Ukuran / Warna,Satuan Jual,Est. HPP Modal (Rp),"Harga Tier A Grosir/Toko (+14,5%)",Harga Tier B Proyek/Kontraktor (+20%),Harga Tier C Retail/Ecer (+28%),MOQ (Min. Order),Status Stok
+1,RJA-GSV-001,Safety (PPE),GOSAVE,Helm Proyek / Safety Helmet V-Gard,"Putih, Kuning, Merah, Biru, Hijau",Pcs,26500,30300,31800,33900,10,Ready
+2,RJA-GSV-002,Safety (PPE),GOSAVE,Helm Proyek FasTrack Putar (Inner Ratchet),"Putih, Kuning, Merah, Biru",Pcs,42000,48100,50400,53800,5,Ready
+3,RJA-GSV-003,Safety (PPE),GOSAVE,Helm Safety + Face Shield Mika Bening,Kuning / Putih + Mika Bening,Set,78000,89300,93600,99800,3,Ready
+4,RJA-GSV-004,Safety (PPE),GOSAVE,Kacamata Safety Fashion Basic Clear,Bening (Clear),Pcs,12500,14300,15000,16000,12,Ready
+5,RJA-GSV-005,Safety (PPE),GOSAVE,Kacamata Safety Fashion Mirror / Smoke,Hitam / Mirror Anti-Silau,Pcs,14500,16600,17400,18600,12,Ready
+6,RJA-GSV-006,Safety (PPE),GOSAVE,Kacamata Safety Legion Eco Clear,Bening Gagang Hitam,Pcs,11000,12600,13200,14100,12,Ready
+7,RJA-GSV-007,Safety (PPE),GOSAVE,Kacamata Las / Welding Goggles Flip-Up,Lensa Gelap DIN 11 Flip,Pcs,24000,27500,28800,30700,6,Ready
+8,RJA-GSV-008,Safety (PPE),GOSAVE,Earplug Ultrafit Tali (Penyumbat Telinga),Oranye / Kuning + Tali,Pasang,4500,5200,5400,5800,50,Ready
+9,RJA-GSV-009,Safety (PPE),GOSAVE,Earmuff Okran (Penutup Telinga Peredam Bising),Merah / Hitam NRR 25dB,Pcs,48000,55000,57600,61400,5,Ready
+10,RJA-GSV-010,Safety (PPE),GOSAVE,Masker Respirator Double Cartridge,NP306 + 2 Cartridge RC203,Set,52000,59500,62400,66600,5,Ready
+11,RJA-GSV-011,Safety (PPE),GOSAVE,Filter / Cartridge Masker Respirator,RC203 Organic Vapor,Pcs,14000,16000,16800,17900,10,Ready
+12,RJA-GSV-012,Safety (PPE),GOSAVE,Masker Medis / Debu 3-Ply (Box 50 Pcs),Earloop Biru / Hijau (50 Pcs),Box,18000,20600,21600,23000,10,Ready
+13,RJA-GSV-013,Safety (PPE),GOSAVE,Rompi Proyek Jaring Eco Mest Vest,Hijau Stabilo / Oranye,Pcs,14500,16600,17400,18600,12,Ready
+14,RJA-GSV-014,Safety (PPE),GOSAVE,Rompi Proyek Jaring V-Vest Scotchlite Tebal,Hijau Stabilo / Oranye,Pcs,28500,32600,34200,36500,10,Ready
+15,RJA-GSV-015,Safety (PPE),GOSAVE,Rompi Kerja 4-Line Mechanic Vest (Drill),Biru Dongker / Merah / Hijau (M-XXL),Pcs,76000,87000,91200,97300,5,Ready
+16,RJA-GSV-016,Safety (PPE),GOSAVE,Sarung Tangan Katun Bintik (Polkadot),Kuning Bintik Hitam (12 Pasang),Lusin,36000,41200,43200,46100,5,Ready
+17,RJA-GSV-017,Safety (PPE),GOSAVE,Sarung Tangan Katun Rajut Benang 6/8,Putih Cream (12 Pasang),Lusin,29000,33200,34800,37100,5,Ready
+18,RJA-GSV-018,Safety (PPE),GOSAVE,Sarung Tangan Kerja Kombinasi Kulit Ecogrip,All Size (Abu-Putih),Pasang,16500,18900,19800,21100,12,Ready
+19,RJA-GSV-019,Safety (PPE),GOSAVE,Sarung Tangan Las Kulit 14 Inch (Golden Touch),Kuning / Merah 14 Inch,Pasang,38000,43500,45600,48600,6,Ready
+20,RJA-GSV-020,Safety (PPE),GOSAVE,Sarung Tangan Karet / PVC Chemical 14 Inch,Merah / Hijau Tahan Kimia,Pasang,22000,25200,26400,28200,10,Ready
+21,RJA-GSV-021,Safety (PPE),GOSAVE,Full Body Harness Eco Single Big Hook,All Size + Single Lanyard,Set,165000,188900,198000,211200,2,Ready
+22,RJA-GSV-022,Safety (PPE),GOSAVE,Full Body Harness Eco Double Big Hook,All Size + Double Lanyard,Set,215000,246200,258000,275200,2,Ready
+23,RJA-GSV-023,Safety (PPE),GOSAVE,Full Body Harness Ecofit Double Big Hook,All Size Ergonomic + Double Hook,Set,245000,280500,294000,313600,2,Ready
+24,RJA-GSV-024,Safety (PPE),GOSAVE,Full Body Harness Pro Absorber Double Hook,All Size + Shock Absorber,Set,335000,383600,402000,428800,2,Indent
+25,RJA-GSV-025,Safety (PPE),GOSAVE,Sabuk Pengaman Kerja (Safety Belt Eco),All Size + Hook Standar,Set,68000,77900,81600,87000,5,Ready
+26,RJA-GSV-026,Safety (PPE),GOSAVE,Back Support Belt (Korset Punggung),"S, M, L, XL, XXL Hitam",Pcs,72000,82400,86400,92200,5,Ready
+27,RJA-GSV-027,Safety (PPE),GOSAVE,Sepatu Boots Karet Safety Sparta (Steel Toe),"Size 39, 40, 41, 42, 43 Kuning/Hitam",Pasang,132000,151100,158400,169000,3,Ready
+28,RJA-GSV-028,Safety (PPE),GOSAVE,Jas Hujan Setelan Baju & Celana Samudra 2S,"Kuning / Biru (L, XL, XXL)",Set,82000,93900,98400,105000,5,Ready
+29,RJA-GSV-029,Safety (PPE),GOSAVE,Jas Hujan Setelan Rainshield 2S,"Hijau / Kuning (L, XL, XXL)",Set,95000,108800,114000,121600,5,Ready
+30,RJA-GSV-030,Safety (PPE),GOSAVE,Apron Las Kulit + Pelindung Lengan,Biru / Kuning Full Set,Set,118000,135100,141600,151000,3,Ready
+31,RJA-GSV-031,Safety (PPE),GOSAVE,Fire Blanket (Selimut Pemadam Api),1.8m x 1.8m Fiberglass,Pcs,145000,166000,174000,185600,2,Indent
+32,RJA-GSV-032,Safety (PPE),GOSAVE,Traffic Cone Kerucut Lalu Lintas 70 cm,Oranye Solid Base + Scotchlite,Pcs,88000,100800,105600,112600,5,Ready
+33,RJA-GSV-033,Safety (PPE),GOSAVE,Safety Line / Garis Polisi (300 Meter),Kuning-Hitam / Merah-Putih 2 Inch,Roll,44000,50400,52800,56300,6,Ready
+34,RJA-GSV-034,Safety (PPE),GOSAVE,Ratchet Tie Down / Tali Pengikat Barang,2 Inch x 10 Meter (Kapasitas 3 Ton),Set,86000,98500,103200,110100,4,Ready
+35,RJA-GSV-035,Safety (PPE),GOSAVE,Webbing Sling Belt Lifting,2 Ton x 3m / 3 Ton x 4m,Pcs,92000,105300,110400,117800,4,Indent
+36,RJA-TKR-036,Hand Tools,TEKIRO,Kunci Ring Pas Satuan (Combination Wrench),"8mm, 10mm, 12mm, 14mm, 17mm, 19mm",Pcs,24000,27500,28800,30700,6,Ready
+37,RJA-TKR-037,Hand Tools,TEKIRO,Kunci Ring Pas Set 11 Pcs (8-24 mm),"8,9,10,11,12,13,14,15,17,19,24mm",Set,235000,269100,282000,300800,2,Ready
+38,RJA-TKR-038,Hand Tools,TEKIRO,Kunci Ring Pas Set 14 Pcs (8-32 mm),8mm s/d 32mm Canvas Bag,Set,365000,417900,438000,467200,2,Ready
+39,RJA-TKR-039,Hand Tools,TEKIRO,Kunci Pas Set 8 Pcs (Open End Wrench),6x7mm s/d 20x22mm,Set,148000,169500,177600,189400,2,Ready
+40,RJA-TKR-040,Hand Tools,TEKIRO,Kunci Ring Set 8 Pcs (Box End Wrench 45°),6x7mm s/d 20x22mm,Set,185000,211800,222000,236800,2,Ready
+41,RJA-TKR-041,Hand Tools,TEKIRO,Kunci Inggris (Adjustable Wrench),8 Inch / 10 Inch / 12 Inch,Pcs,78000,89300,93600,99800,3,Ready
+42,RJA-TKR-042,Hand Tools,TEKIRO,Kunci Pipa Heavy Duty (Pipe Wrench),12 Inch / 14 Inch / 18 Inch,Pcs,115000,131700,138000,147200,3,Ready
+43,RJA-TKR-043,Hand Tools,TEKIRO,Kunci L Set 9 Pcs Panjang Ballpoint,1.5mm s/d 10mm Long,Set,84000,96200,100800,107500,4,Ready
+44,RJA-TKR-044,Hand Tools,TEKIRO,Kunci L Bintang Set 9 Pcs (Torx Key Set),T10 s/d T50 Long Tamper,Set,92000,105300,110400,117800,3,Ready
+45,RJA-TKR-045,Hand Tools,TEKIRO,"Kunci Soket Set 24 Pcs 1/2"" DR (Box Besi)",6PT / 12PT (8mm-32mm),Set,545000,624000,654000,697600,1,Ready
+46,RJA-TKR-046,Hand Tools,TEKIRO,Kunci T Sok (T-Type Socket Wrench),"8mm, 10mm, 12mm, 14mm",Pcs,28500,32600,34200,36500,6,Ready
+47,RJA-TKR-047,Hand Tools,TEKIRO,Tang Kombinasi (Lineman's Pliers),7 Inch / 8 Inch Gagang Hijau-Hitam,Pcs,46000,52700,55200,58900,4,Ready
+48,RJA-TKR-048,Hand Tools,TEKIRO,Tang Potong (Diagonal Cutting Pliers),6 Inch / 7 Inch,Pcs,42000,48100,50400,53800,4,Ready
+49,RJA-TKR-049,Hand Tools,TEKIRO,Tang Lancip (Long Nose Pliers),6 Inch / 8 Inch,Pcs,43000,49200,51600,55000,4,Ready
+50,RJA-TKR-050,Hand Tools,TEKIRO,Tang Buaya 10 Inch (Locking Pliers),10 Inch Lurus / Bengkok,Pcs,74000,84700,88800,94700,3,Ready
+51,RJA-TKR-051,Hand Tools,TEKIRO,Tang Kakaktua / Potong Kawat Beton 9 Inch,9 Inch Tower Pincer,Pcs,54000,61800,64800,69100,4,Ready
+52,RJA-TKR-052,Hand Tools,TEKIRO,Tang Rivet (Hand Riveter),"2.4mm, 3.2mm, 4.0mm, 4.8mm",Pcs,68000,77900,81600,87000,3,Ready
+53,RJA-TKR-053,Hand Tools,TEKIRO,Tang Snap Ring 7 Inch,Lurus / Bengkok (Buka / Tutup),Pcs,49000,56100,58800,62700,4,Ready
+54,RJA-TKR-054,Hand Tools,TEKIRO,Obeng Plus (+) & Minus (-) Cushion Grip,"4 Inch, 6 Inch, 8 Inch",Pcs,21500,24600,25800,27500,6,Ready
+55,RJA-TKR-055,Hand Tools,TEKIRO,Obeng Set 6 Pcs / 7 Pcs Go-Thru (Ketok),Plus & Minus Gagang Tembus,Set,118000,135100,141600,151000,3,Ready
+56,RJA-TKR-056,Hand Tools,TEKIRO,Obeng Tespen Listrik Digital / Standar,AC/DC 12-250V / Tespen Kecil,Pcs,18500,21200,22200,23700,10,Ready
+57,RJA-TKR-057,Hand Tools,TEKIRO,Palu Kambing Gagang Fiber 16 Oz (Claw Hammer),16 Oz (0.45 Kg) Fiber,Pcs,56000,64100,67200,71700,4,Ready
+58,RJA-TKR-058,Hand Tools,TEKIRO,Palu Konde / Ball Pein Hammer,16 Oz / 24 Oz Gagang Fiber,Pcs,54000,61800,64800,69100,4,Ready
+59,RJA-TKR-059,Hand Tools,TEKIRO,Palu Bodem / Batu Gagang Fiber,2 Lb / 4 Lb,Pcs,76000,87000,91200,97300,3,Ready
+60,RJA-TKR-060,Hand Tools,TEKIRO,Palu Karet / Double Plastic Hammer,35 mm / 40 mm Gagang Fiber,Pcs,44000,50400,52800,56300,4,Ready
+61,RJA-TKR-061,Hand Tools,TEKIRO,Meteran Ukur Karet (Measuring Tape),5 Meter / 7.5 Meter Auto-Lock,Pcs,32000,36600,38400,41000,6,Ready
+62,RJA-TKR-062,Hand Tools,TEKIRO,Gergaji Besi Set (Hacksaw Frame + Mata),12 Inch Heavy Duty,Pcs,64000,73300,76800,81900,4,Ready
+63,RJA-TKR-063,Hand Tools,TEKIRO,Gergaji Kayu Gagang Karet TPR,18 Inch / 20 Inch,Pcs,68000,77900,81600,87000,4,Ready
+64,RJA-TKR-064,Hand Tools,TEKIRO,Kikir Besi Set 6 Pcs / Kikir Flat 8 Inch,Set Mini 6 Pcs / Flat 8 Inch,Set,52000,59500,62400,66600,4,Ready
+65,RJA-TKR-065,Hand Tools,TEKIRO,Pahat Beton Topi / Rata & Lancip,8 Inch / 10 Inch / 12 Inch,Pcs,34000,38900,40800,43500,6,Ready
+66,RJA-TKR-066,Hand Tools,TEKIRO,Gunting Seng / Baja Ringan Lurus 10 Inch,10 Inch Straight Aviation Snip,Pcs,78000,89300,93600,99800,3,Ready
+67,RJA-TKR-067,Hand Tools,TEKIRO,Gunting Dahan / Taman (Pruning Shears),8 Inch SK5 Steel,Pcs,58000,66400,69600,74200,4,Ready
+68,RJA-TKR-068,Hand Tools,TEKIRO,Cutter Knife Heavy Duty Auto-Lock 18 mm,18 mm + Refill Blade,Pcs,24500,28100,29400,31400,6,Ready
+69,RJA-TKR-069,Hand Tools,TEKIRO,Ragum Meja / Catok Besi (Bench Vise),4 Inch / 6 Inch Swivel Base,Pcs,340000,389300,408000,435200,1,Indent
+70,RJA-TKR-070,Hand Tools,TEKIRO,Tool Box Besi 3 Susun (Cantilever Box),420 x 200 x 150 mm Hijau,Pcs,265000,303400,318000,339200,2,Ready
+71,RJA-BGN-071,Bahan Bangunan,Non-Brand,Terpal Plastik A3 / A5 / A8 / A12,"3x4m, 4x6m, 6x8m Biru-Oranye",Lembar,48000,55000,57600,61400,5,Ready
+72,RJA-BGN-072,Bahan Bangunan,Non-Brand,Karung Plastik / Karung Puing (Bal 500 Lbr),50x75 cm / 60x100 cm Putih,Bal,325000,372100,390000,416000,1,Ready
+73,RJA-BGN-073,Bahan Bangunan,Non-Brand,Ember Cor Anti Pecah (1 Lusin),Ukuran 14 / 16 / 18 Hitam & Hijau,Lusin,66000,75600,79200,84500,2,Ready
+74,RJA-BGN-074,Bahan Bangunan,Non-Brand,Sendok Semen Bulat / Lancip Gagang Kayu,"6"", 7"", 8"" Plat Baja",Pcs,11500,13200,13800,14700,12,Ready
+75,RJA-BGN-075,Bahan Bangunan,Non-Brand,Roskam Baja / Roskam PVC Perata Acian,30 cm / 40 cm Gagang Kayu/PVC,Pcs,16000,18300,19200,20500,10,Ready
+76,RJA-BGN-076,Bahan Bangunan,Non-Brand,Benang Tukang / Benang Nilon (1 Pak 12 Roll),Putih / Warna Roll Besar,Pak,24000,27500,28800,30700,5,Ready
+77,RJA-BGN-077,Bahan Bangunan,Non-Brand,Waterpass Aluminium Magnet,"45 cm, 60 cm, 100 cm",Pcs,36000,41200,43200,46100,5,Ready
+78,RJA-BGN-078,Bahan Bangunan,Non-Brand,Lot Timbang / Unting-Unting Besi,"200 gr, 300 gr, 500 gr",Pcs,14500,16600,17400,18600,10,Ready
+79,RJA-BGN-079,Bahan Bangunan,Non-Brand,Kuas Cat Bulu Putih / Hitam (Lusin),"1"", 1.5"", 2"", 2.5"", 3"", 4""",Lusin,54000,61800,64800,69100,2,Ready
+80,RJA-BGN-080,Bahan Bangunan,Non-Brand,Kuas Roll Cat Tembok 9 Inch + Bak Cat,9 Inch Bulu Putih + Bak Plastik,Set,23500,26900,28200,30100,6,Ready
+81,RJA-BGN-081,Bahan Bangunan,Non-Brand,Kape Gagang Kayu / Plastik Dempul,"2 Inch, 3 Inch, 4 Inch",Pcs,6500,7400,7800,8300,12,Ready
+82,RJA-BGN-082,Bahan Bangunan,Non-Brand,Amplas Kertas & Kain Meteran / Lembar,"Grid #60, #80, #120, #240, #400, #1000",Lembar,3800,4400,4600,4900,50,Ready
+83,RJA-BGN-083,Bahan Bangunan,Non-Brand,Kawat Bendrat / Ikat Beton BWG 21 (Roll 20 Kg),BWG 21 (0.8 mm) Roll 20 Kg,Roll,248000,284000,297600,317400,1,Ready
+84,RJA-BGN-084,Bahan Bangunan,Non-Brand,Paku Kayu / Paku Triplek Biasa (Dus 30 Kg),"2cm, 3cm, 4cm, 5cm, 7cm, 10cm, 12cm",Dus,385000,440800,462000,492800,1,Ready
+85,RJA-BGN-085,Bahan Bangunan,Non-Brand,Paku Beton Putih & Hitam (Kotak),"2cm, 3cm, 4cm, 5cm, 7cm, 10cm",Kotak,14500,16600,17400,18600,10,Ready
+86,RJA-BGN-086,Bahan Bangunan,Non-Brand,Paku Payung / Paku Seng Gelombang (Kotak),5 cm / 7 cm Galvanis,Kotak,19000,21800,22800,24300,10,Ready
+87,RJA-BGN-087,Bahan Bangunan,Non-Brand,Sekrup Gypsum Hitam (Kotak Isi 1000 Pcs),"6x1"", 6x1 1/4"", 6x1 1/2"", 6x2""",Kotak,34000,38900,40800,43500,5,Ready
+88,RJA-BGN-088,Bahan Bangunan,Non-Brand,Baut Roofing / Sekrup Baja Ringan (Kotak),"10x16, 12x20, 12x50 + Karet",Kotak,48000,55000,57600,61400,5,Ready
+89,RJA-BGN-089,Bahan Bangunan,Non-Brand,Fischer Plastik + Sekrup (Kotak Isi 100 Set),"S5, S6, S8, S10",Kotak,13500,15500,16200,17300,10,Ready
+90,RJA-BGN-090,Bahan Bangunan,Non-Brand,Dynabolt / Angkur Beton Besi Kuning (Kotak),"M8x65, M10x77, M12x99",Kotak,46000,52700,55200,58900,5,Ready
+91,RJA-BGN-091,Bahan Bangunan,Non-Brand,Seal Tape Pipa PVC (1 Kotak Isi 12 Roll),1/2 Inch x 10 Meter,Kotak,26000,29800,31200,33300,5,Ready
+92,RJA-BGN-092,Bahan Bangunan,Non-Brand,Lem Pipa PVC Kaleng / Tube,Tube 40 gr / Kaleng 400 gr,Kaleng,32000,36600,38400,41000,6,Ready
+93,RJA-BGN-093,Bahan Bangunan,Non-Brand,Lem Kuning Serbaguna / Lem HPL Kaleng,Kaleng 600 gr / 2.5 Kg,Kaleng,38000,43500,45600,48600,6,Ready
+94,RJA-BGN-094,Bahan Bangunan,Non-Brand,Lakban Kertas (Masking Tape),1 Inch (24mm) / 2 Inch (48mm),Roll,6800,7800,8200,8700,12,Ready
+95,RJA-BGN-095,Bahan Bangunan,Non-Brand,Lakban Bening / Coklat Packing (1 Slop 6 Roll),45mm x 90 Yard,Slop,44000,50400,52800,56300,4,Ready
+96,RJA-BGN-096,Bahan Bangunan,Non-Brand,Isolasi Listrik Hitam PVC (1 Slop 10 Roll),0.13mm x 18mm x 20 Yard,Slop,38000,43500,45600,48600,5,Ready
+97,RJA-BGN-097,Bahan Bangunan,Non-Brand,Kabel Ties Nilon Hitam & Putih (Pak 100 Pcs),"10cm, 15cm, 20cm, 25cm, 30cm",Pak,9500,10900,11400,12200,10,Ready
+98,RJA-BGN-098,Bahan Bangunan,Non-Brand,Sapu Lidi Taman Gagang / Sapu Ijuk Lantai,Gagang Bambu / Kayu Standar,Pcs,14000,16000,16800,17900,10,Ready
+99,RJA-BGN-099,Bahan Bangunan,Non-Brand,Sekop Pasir / Tanah Gagang Besi & Kayu,Ujung Lancip / Ujung Kotak,Pcs,46000,52700,55200,58900,5,Ready
+100,RJA-BGN-100,Bahan Bangunan,Non-Brand,Gerobak Sorong Pasir / Artco-Style Merah,Bak Tebal + Ban Hidup / Ban Mati,Unit,435000,498100,522000,556800,1,Ready
