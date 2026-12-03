@@ -709,8 +709,10 @@ html[data-theme="dark"] .card-media { background: #f4f6f8; }
   .hero { padding-top: 24px; }
   .hero h1 { font-size: clamp(30px, 8.4vw, 42px); letter-spacing: -1.3px; }
   .hero-sub { font-size: 12.5px; }
+  .sheet-tabs { gap: 2px; }
   .sheet-tab { padding: 12px 12px 13px; font-size: 12px; }
   .sheet-tab .icon { display: none; }
+  .sheet-tab .tab-count { display: none; }
   .main-content { padding-top: 14px; }
   .toolbar { padding: 7px; gap: 6px; border-radius: 12px; }
   .searchbox { flex-basis: 100%; }
@@ -1315,7 +1317,7 @@ window.RJA_DATA = {"meta":{"title":"Master Katalog 100 SKU & Rule Kerja","compan
 
   const LS_SETTINGS = 'rja_catalog_settings_v2';
   const LS_QUOTE = 'rja_quote_v2';
-  const SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/1dJILSTXKMXxX2Q9C-HnvAEs8aOUSs4geGgr47OVouYA/gviz/tq?tqx=out:csv&sheet=Master_SKU_Harga&range=A4:M104';
+  const SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/1dJILSTXKMXxX2Q9C-HnvAEs8aOUSs4geGgr47OVouYA/gviz/tq?tqx=out:csv&sheet=Master_SKU_Harga&range=A4:M';
   const SHEET_EDIT_URL = 'https://docs.google.com/spreadsheets/d/1dJILSTXKMXxX2Q9C-HnvAEs8aOUSs4geGgr47OVouYA/edit';
   const TIER_MARKUP = { A: 0.145, B: 0.20, C: 0.28 };
   const TIER_LABEL = { A: 'Grosir / Toko', B: 'Proyek / Kontraktor', C: 'Retail / Ecer' };
@@ -3509,3 +3511,4 @@ window.RJA_DATA = {"meta":{"title":"Master Katalog 100 SKU & Rule Kerja","compan
 </script>
 </body>
 </html>
+
