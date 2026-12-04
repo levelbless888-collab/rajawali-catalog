@@ -503,7 +503,7 @@ html[data-theme="dark"] .card-media { background: #f4f6f8; }
 /* ---------- Overlay / modal / drawer ---------- */
 .overlay { position: fixed; inset: 0; z-index: 100; background: rgba(5, 13, 23, .62); backdrop-filter: blur(3px); animation: fadeIn .18s ease; }
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-@keyframes slideUp { from { opacity: 0; transform: translateY(14px) scale(.985); } to { opacity: 1; transform: none; } }
+@keyframes slideUp { from { opacity: 0; transform: translate(-50%, calc(-50% + 14px)) scale(.985); } to { opacity: 1; transform: translate(-50%, -50%); } }
 @keyframes slideInRight { from { transform: translateX(100%); } to { transform: none; } }
 .modal {
   position: fixed; z-index: 110; left: 50%; top: 50%; transform: translate(-50%, -50%);
